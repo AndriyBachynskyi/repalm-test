@@ -1,0 +1,32 @@
+ @media (max-width: 768px) {
+    .header-menu{
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    header ul li {
+      width: 100%;
+    }
+
+    header ul li ul {
+      position: static;
+      transform: translateY(0);
+      opacity: 1;
+      visibility: visible;
+      display: none;
+    }
+
+    header ul li:hover ul {
+      display: block;
+      z-index: 1000;
+    }
+  }
+
+
+  /* Адаптив картки з товаром */
+  @media (max-width: 320px) {
+    .product-card {
+      width: 100%;
+      height: auto;
+    }
+}
